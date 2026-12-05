@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">UnoStely Lock Screen</string>
+    <string name="notification_listener_label">UnoStely Notifications</string>
+    <string name="biometric_title">Desbloquear UnoStely</string>
+    <string name="biometric_subtitle">Usa tu rostro o huella</string>
+    <string name="biometric_negative">Usar PIN</string>
+    <string name="enter_pin">Introduce el código</string>
+    <string name="wrong_pin">Código incorrecto</string>
+    <string name="settings">Ajustes</string>
+    <string name="wallpaper">Fondo de pantalla</string>
+    <string name="clock_style">Estilo del reloj</string>
+    <string name="enable_pin">Activar código PIN</string>
+    <string name="change_pin">Cambiar PIN</string>
+    <string name="use_biometric">Usar reconocimiento biométrico</string>
+    <string name="notifications">Notificaciones</string>
+    <string name="music_controls">Controles de música</string>
+    <string name="about">Acerca de</string>
+    <string name="version">Versión 1.0.0</string>
+    <string name="lock">Bloquear</string>
+    <string name="swipe_to_unlock">Desliza para desbloquear</string>
+</resources>
