@@ -4,7 +4,7 @@ name: Crear APK UnoStely Lock Screen
 on:
   push:
     branches:
-      - principal
+      - main
   workflow_dispatch:
 
 permissions:
@@ -76,4 +76,3 @@ jobs:
           name: UnoStely-LockScreen-APK
           path: ${{ env.APK_PATH }}
           if-no-files-found: error
-          
